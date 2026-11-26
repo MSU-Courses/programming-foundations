@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="Цепочка: ошибка человека приводит к дефекту в коде, дефект может привести к отказу программы. Тестирование замечает отказ, отладка по отказу находит дефект" font-family="Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace">
+<defs>
+<marker id="ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#16202f"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#4338ca"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#b91c1c"/></marker>
+</defs>
+<rect x="0" y="0" width="920" height="290" fill="#ffffff"/>
+<rect x="30" y="60" width="240" height="92" rx="10" fill="#ffffff" stroke="#16202f" stroke-width="1.5"/>
+<text x="150" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#16202f">Ошибка</text>
+<text x="150" y="110" text-anchor="middle" font-size="12" fill="#64748b">действие человека</text>
+<text x="150" y="132" text-anchor="middle" font-size="12" fill="#16202f">неверно понял требование</text>
+<rect x="340" y="60" width="240" height="92" rx="10" fill="#ffffff" stroke="#16202f" stroke-width="1.5"/>
+<text x="460" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#16202f">Дефект</text>
+<text x="460" y="110" text-anchor="middle" font-size="12" fill="#64748b">неправильное место в коде</text>
+<text x="460" y="132" text-anchor="middle" font-size="12" fill="#16202f">if (damage &lt; 0)</text>
+<rect x="650" y="60" width="240" height="92" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="770" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#b91c1c">Отказ</text>
+<text x="770" y="110" text-anchor="middle" font-size="12" fill="#64748b">неправильная работа</text>
+<text x="770" y="132" text-anchor="middle" font-size="12" fill="#16202f">calcDamage(5, 5) вернула 0</text>
+<line x1="272" y1="106" x2="336" y2="106" stroke="#16202f" stroke-width="1.6" marker-end="url(#ai)"/>
+<text x="304" y="96" text-anchor="middle" font-size="11" fill="#64748b">приводит</text>
+<line x1="582" y1="106" x2="646" y2="106" stroke="#16202f" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ai)"/>
+<text x="614" y="96" text-anchor="middle" font-size="11" fill="#64748b">может</text>
+<text x="614" y="40" text-anchor="middle" font-size="11" fill="#64748b">только на подходящих данных</text>
+<line x1="614" y1="46" x2="614" y2="88" stroke="#ccd6e5" stroke-width="1.2"/>
+<path d="M 770 154 L 770 200" stroke="#b91c1c" stroke-width="1.6" fill="none" marker-start="url(#ar)"/>
+<text x="770" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">Тестирование</text>
+<text x="770" y="242" text-anchor="middle" font-size="12" fill="#16202f">запускает программу и</text>
+<text x="770" y="260" text-anchor="middle" font-size="12" fill="#16202f">замечает отказ</text>
+<path d="M 650 230 C 560 230 470 230 470 158" stroke="#4338ca" stroke-width="1.6" fill="none" marker-end="url(#aa)"/>
+<text x="460" y="222" text-anchor="end" font-size="13" font-weight="700" fill="#4338ca">Отладка</text>
+<text x="460" y="242" text-anchor="end" font-size="12" fill="#16202f">по отказу находит</text>
+<text x="460" y="260" text-anchor="end" font-size="12" fill="#16202f">и исправляет дефект</text>
+</svg>
